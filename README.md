@@ -9,16 +9,17 @@ Una vez abierto la carpeta en visual Studio, he accedido a la terminal y he hech
 
 docker compose up \-d   
 Después he hecho docker compose ps  
-![][assets/img1.png]
+
+![](assets/img1.png)
 
 En docker se genero los container
 
-![][assets/img2.png]
+![](assets/img2.png)
 
 He puesto http\://localhost:8069 y funciona.  
 He puesto la contraseña Master: admin\_master\_sge
 
-![][assets/img3.png]  
+![](assets/img3.png)  
 He metido mi sesión y contraseña. Funciona bien Odoo  
-![][assets/img4.png]
+![](assets/img4.png)
 
