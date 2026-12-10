@@ -34,6 +34,17 @@ Odoo necesita como mínimo 2 núcleos, 4 GB de RAM y 10 GB de disco. El equipo u
 
 Deben estar libres los puertos 8069 y 8072 (Odoo), 5432 (PostgreSQL), 5050 (pgAdmin) y 8080 y 3306 (Dolibarr).
 
+## 3. Arquitectura y estructura del proyecto
+
+El entorno se define en docker-compose.yml con:
+
+- sge_odoo (odoo 18): servidor ERP.
+- sge_postgres (postgres 16): base de datos de Odoo. 
+- sge_pgadmin: administración gráfica de PostgreSQL.
+- sge_dolibarr y sge_dolibarr_mariadb
+
+Los contenedores se comunican por una red interna de Docker, Odoo accede a PostgreSQL. Los datos se guardan en volúmenes persistentes, así que no se pierden al recrear los contenedores. Los principales son sge_odoo_db_data  y sge_odoo_web_data.
+
 
 
 # Dolibarr
