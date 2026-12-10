@@ -33,8 +33,11 @@ docker compose ps
 ```
 
 ![](assets/img7.png) 
+
 Para entrar en Dolibarr se tiene que cambiar la contraseña en .env y el usuario admin  
 ![](assets/img5.png) 
+
 El usuario y la contraseña fue cambiado en .env por admin y contraseña joaquidoli  
 Esto es lo que ve en dolibarr  
+
 ![](assets/img6.png)
