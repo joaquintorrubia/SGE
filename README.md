@@ -66,3 +66,10 @@ El usuario y la contraseña fue cambiado en .env por admin y contraseña joaquid
 Esto es lo que ve en dolibarr  
 
 ![](assets/img6.png)
+
+## 6. Verificación y pruebas funcionales
+
+Primero comprobé con docker compose ps que todos los contenedores estaban en estado Up y que PostgreSQL aparecía como healthy. Después revisé los logs de Odoo con docker compose logs odoo --tail 50 para confirmar que no había errores.
+
+accedí a Odoo en http://localhost:8069 y a pgAdmin en http://localhost:5050, y en los dos inicié sesión sin problemas. Por último, creé un contacto en Odoo, reinicié el contenedor con docker compose restart odoo y comprobé que el contacto seguía ahí, lo que demuestra que los datos se guardan correctamente en los volúmenes.
+
