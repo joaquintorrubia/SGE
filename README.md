@@ -23,3 +23,18 @@ He puesto la contraseña Master: admin\_master\_sge
 He metido mi sesión y contraseña. Funciona bien Odoo  
 ![](assets/img4.png)
 
+# Dolibarr
+
+Para probar Dolibarr en visual studio hay que meter en la terminal el siguiente comando:
+
+```
+docker compose up -d dolibarr-db dolibarr
+docker compose ps
+```
+
+![][image6]  
+Para entrar en Dolibarr se tiene que cambiar la contraseña en .env y el usuario admin  
+![][image7]  
+El usuario y la contraseña fue cambiado en .env por admin y contraseña joaquidoli  
+Esto es lo que ve en dolibarr  
+![][image8]
