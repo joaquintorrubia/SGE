@@ -32,9 +32,9 @@ docker compose up -d dolibarr-db dolibarr
 docker compose ps
 ```
 
-![][image6]  
+![](assets/img7.png) 
 Para entrar en Dolibarr se tiene que cambiar la contraseña en .env y el usuario admin  
-![][image7]  
+![](assets/img5.png) 
 El usuario y la contraseña fue cambiado en .env por admin y contraseña joaquidoli  
 Esto es lo que ve en dolibarr  
-![][image8]
+![](assets/img6.png)
