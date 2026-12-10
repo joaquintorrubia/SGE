@@ -1,4 +1,4 @@
-# # SGE – Despliegue
+## SGE – Despliegue
 
 
 ## 1. Visión general y alcance
