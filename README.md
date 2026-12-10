@@ -9,7 +9,7 @@ Una vez abierto la carpeta en visual Studio, he accedido a la terminal y he hech
 
 docker compose up \-d   
 Después he hecho docker compose ps  
-![][asstes/image1.png]
+![][assets/img1.png]
 
 En docker se genero los container
 
