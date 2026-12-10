@@ -1,0 +1,11 @@
+# Mínimo
+
+.env
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+
+# Configuración local con contraseñas (se versiona odoo.conf.example)
+ud02-despliegue/config/odoo.conf

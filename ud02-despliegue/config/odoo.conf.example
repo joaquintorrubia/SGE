@@ -1,0 +1,15 @@
+# Plantilla de configuración de Odoo.
+# Copiar como odoo.conf y cambiar admin_passwd en local.
+# La contraseña de la base de datos se toma de la variable PASSWORD del .env.
+
+[options]
+addons_path = /usr/lib/python3/dist-packages/odoo/addons,/mnt/extra-addons
+data_dir = /var/lib/odoo
+admin_passwd = CAMBIAR_EN_LOCAL
+list_db = True
+proxy_mode = False
+log_level = info
+limit_memory_hard = 2684354560
+limit_memory_soft = 2147483648
+limit_time_cpu = 600
+limit_time_real = 1200
